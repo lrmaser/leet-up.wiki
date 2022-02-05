@@ -1,0 +1,1 @@
+![LeetUp Schema](https://user-images.githubusercontent.com/92398763/152627398-9e3054d8-e7a3-4df4-89be-ba482a351b68.png)
