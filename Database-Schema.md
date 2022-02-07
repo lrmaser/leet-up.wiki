@@ -1,4 +1,4 @@
-![LeetUp Schema](https://user-images.githubusercontent.com/92398763/152627398-9e3054d8-e7a3-4df4-89be-ba482a351b68.png)
+![LeetUp Schema (1)](https://user-images.githubusercontent.com/92398763/152845975-957b42d0-7103-4780-9c45-2b297f933164.png)
 
 ## `Users`
 | Column Name    | Data Type    | Constraints           |
@@ -47,7 +47,6 @@
 |----------------|--------------|-----------------------|
 | id             | integer      | primary key, not null |
 | hostId         | integer      | foreign key, not null |
-| venueId        | integer      | foreign key, not null |
 | categoryId     | integer      | foreign key, not null |
 | name           | varchar(80)  | not null              |
 | date           | datetime     | not null              |
@@ -57,19 +56,4 @@
 | createdAt      | timestamp    | not null              |
 | updatedAt      | timestamp    | not null              |
 * `hostId` references `Users` table
-* `venueId` references `Venues` table
 * `categoryId` references `Groups` table
-
-## `Venues`
-| Column Name    | Data Type    | Constraints           |
-|----------------|--------------|-----------------------|
-| id             | integer      | primary key, not null |
-| name           | varchar(80)  | not null              |
-| address        | varchar(255) | not null              |
-| city           | varchar(255) |                       |
-| state          | varchar(20)  |                       |
-| zipCode        | varchar(10)  |                       |
-| lat            | decimal      |                       |
-| long           | decimal      |                       |
-| createdAt      | timestamp    | not null              |
-| updatedAt      | timestamp    | not null              |
