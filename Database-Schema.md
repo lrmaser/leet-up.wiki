@@ -51,7 +51,7 @@
 | name           | varchar(80)  | not null              |
 | date           | datetime     | not null              |
 | capacity       | integer      | not null              |
-| image          | varchar(255) |                       |
+| image          | text         |                       |
 | details        | text         |                       |
 | createdAt      | timestamp    | not null              |
 | updatedAt      | timestamp    | not null              |
