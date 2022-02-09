@@ -1,4 +1,4 @@
-![LeetUp Schema (1)](https://user-images.githubusercontent.com/92398763/152845975-957b42d0-7103-4780-9c45-2b297f933164.png)
+![LeetUp Schema (2)](https://user-images.githubusercontent.com/92398763/153257600-f44114ca-4227-4f64-8b9b-bc967a7cc602.png)
 
 ## `Users`
 | Column Name    | Data Type    | Constraints           |
