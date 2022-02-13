@@ -1,4 +1,4 @@
-![LeetUp Schema (2)](https://user-images.githubusercontent.com/92398763/153257600-f44114ca-4227-4f64-8b9b-bc967a7cc602.png)
+![LeetUp Schema (3)](https://user-images.githubusercontent.com/92398763/153733632-ae7a40df-de3a-4bc5-bf8a-a5dd20d8e2b5.png)
 
 ## `Users`
 | Column Name    | Data Type    | Constraints           |
@@ -36,11 +36,13 @@
 | Column Name    | Data Type    | Constraints           |
 |----------------|--------------|-----------------------|
 | id             | integer      | primary key, not null |
+| ownerId        | integer      | foreign key, not null |
 | name           | varchar(80)  | not null              |
 | type           | varchar(50)  |                       |
 | details        | text         |                       |
 | createdAt      | timestamp    | not null              |
 | updatedAt      | timestamp    | not null              |
+* `ownerId` references `Users` table
 
 ## `Events`
 | Column Name    | Data Type    | Constraints           |
